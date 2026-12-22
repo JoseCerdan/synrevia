@@ -30,6 +30,7 @@ html{scroll-behavior:smooth}
 <a href="#features" style="color: #dff1f7; text-decoration: none">Features</a>
 <a href="#pricing" style="color: #dff1f7; text-decoration: none">Pricing</a>
 <a href="#about" style="color: #dff1f7; text-decoration: none">About</a>
+<a href="#contact" style="color: #dff1f7; text-decoration: none">Contact</a>
 <a target="_blank" rel="noopener" href="https://claude.ai/artifact/YZzmhGnB26NWc2WHmU3X3y" style="color: #dff1f7; text-decoration: none; font-weight: 600">Sign in</a>
 <a href="#access" style="color: #06222e; background: #ff2e7e; text-decoration: none; padding: 10px 18px; border-radius: 10px; font-weight: 600; min-height: 44px; display: inline-flex; align-items: center">Get access</a>
 </div></nav>
@@ -122,7 +123,7 @@ html{scroll-behavior:smooth}
 <p style="margin: 0"><b style="font: 700 36px 'Space Grotesk'">Let's talk</b><br><span style="font-size: 15px; color: #3d6575">A price for your group size. Get in touch and we'll reply within two working days.</span></p>
 <ul style="margin: 0; padding-left: 20px; font-size: 15px; display: grid; gap: 6px">
 <li>Everything in Pro for your group</li><li>Onboarding session for your team</li><li>Invoice billing</li><li>Need your library or licence team to approve it? Contact us and we'll send a one-page justification of cost and time saved.</li></ul>
-<a href="mailto:jose@optimov.com?subject=Synrevia%20for%20teams" style="margin-top: auto; text-align: center; border: 2px solid #06222e; color: #06222e; text-decoration: none; font-weight: 700; padding: 12px; border-radius: 12px; min-height: 44px">Contact us</a>
+<a href="#contact" onclick="setTopic('teams')" style="margin-top: auto; text-align: center; border: 2px solid #06222e; color: #06222e; text-decoration: none; font-weight: 700; padding: 12px; border-radius: 12px; min-height: 44px">Contact us</a>
 </div></div></section>
 
 <section id="access" style="background: #ff2e7e; color: #06222e">
@@ -145,15 +146,54 @@ html{scroll-behavior:smooth}
 <h3 style="margin: 0 0 4px; font: 700 22px 'Space Grotesk'">José Cerdán, founder</h3>
 <p style="margin: 0 0 14px; font-size: 15px; color: #3d6575">Physiotherapist · PhD in health research, Aarhus University</p>
 <p style="margin: 0 0 14px; font-size: 16px">José has spent his career between clinical practice and digital-health research, with a PhD on telemedicine and telerehabilitation. He built Synrevia to take the slowest part, the protocol, off researchers' desks without hiding how it is done.</p>
-<p style="margin: 0; font-size: 15px">Read more on his blog: <a target="_blank" rel="noopener" href="https://optimov.com" style="color: #b0145a; font-weight: 600">optimov.com</a> · <a href="mailto:jose@optimov.com" style="color: #b0145a; font-weight: 600">jose@optimov.com</a></p>
+<p style="margin: 0; font-size: 15px">Read more on his blog: <a target="_blank" rel="noopener" href="https://optimov.com/#synrevia" style="color: #b0145a; font-weight: 600">why we rebuilt Erudita.tech as Synrevia</a> · <a href="#contact" style="color: #b0145a; font-weight: 600">contact us</a></p>
+</div></section>
+
+<section id="contact" style="background: #fff">
+<div style="max-width: 1240px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px">
+<h2 style="margin: 0 0 12px; font: 700 clamp(30px, 3.6vw, 44px)/1.08 'Space Grotesk', sans-serif">Contact us</h2>
+<p style="margin: 0 0 12px; color: #3d6575">Questions about Synrevia, a quote for your team or institution, or a one-page justification for your library or licence team: write to us here.</p>
+<p style="margin: 0; color: #3d6575">We reply within two working days.</p>
+</div>
+<form id="cform" style="flex: 1 1 520px; display: grid; gap: 14px" novalidate>
+<p style="position: absolute; left: -9999px" aria-hidden="true"><label>Leave empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: grid; gap: 6px; font-size: 15px; font-weight: 600">Name<input name="name" required autocomplete="name" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #9cc3d0; border-radius: 10px; background: #fff; color: #06222e; min-height: 44px"></label>
+<label style="display: grid; gap: 6px; font-size: 15px; font-weight: 600">Email<input name="email" type="email" required autocomplete="email" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #9cc3d0; border-radius: 10px; background: #fff; color: #06222e; min-height: 44px"></label>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px">
+<label style="display: grid; gap: 6px; font-size: 15px; font-weight: 600">Organisation (optional)<input name="org" autocomplete="organization" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #9cc3d0; border-radius: 10px; background: #fff; color: #06222e; min-height: 44px"></label>
+<label style="display: grid; gap: 6px; font-size: 15px; font-weight: 600">Topic<select name="topic" id="ctopic" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #9cc3d0; border-radius: 10px; background: #fff; color: #06222e; min-height: 44px"><option value="question">A question about Synrevia</option><option value="teams">Teams and institutions</option><option value="justification">Justification for my library or licence team</option><option value="support">Help with my account or a payment</option><option value="other">Something else</option></select></label>
+</div>
+<label style="display: grid; gap: 6px; font-size: 15px; font-weight: 600">Message<textarea name="message" required rows="5" style="width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; padding: 12px 14px; border: 1px solid #9cc3d0; border-radius: 10px; background: #fff; color: #06222e; min-height: 44px; resize: vertical"></textarea></label>
+<label style="display: flex; gap: 10px; align-items: flex-start; font-size: 14px; color: #3d6575"><input type="checkbox" name="consent" required style="width: 20px; height: 20px; margin-top: 2px">I agree that Fysiolutions JC ApS stores my message and contact details to answer me.</label>
+<p id="cerr" role="alert" style="margin: 0; color: #b0145a; font-size: 15px; min-height: 1em"></p>
+<div><button type="submit" style="background: #ff2e7e; color: #06222e; border: 0; font: 700 17px Inter, sans-serif; padding: 14px 28px; border-radius: 12px; min-height: 44px; cursor: pointer">Send message</button></div>
+</form>
 </div></section>
 
 <footer style="background: #06222e; color: #8fb7c6; font-size: 14px">
 <div style="max-width: 1240px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; gap: 12px 32px; justify-content: space-between">
 <span>© 2026 Synrevia · Fysiolutions JC ApS, CVR 32880010, Denmark · formerly Erudita.tech</span>
-<span>Questions: <a href="mailto:jose@optimov.com" style="color: #dff1f7">jose@optimov.com</a></span>
+<span>Questions? <a href="#contact" style="color: #dff1f7">Contact us</a></span>
 </div></footer>
 </div>
 
+<script>
+function setTopic(v){var t=document.getElementById("ctopic");if(t)t.value=v;}
+(function(){var f=document.getElementById("cform");if(!f)return;var err=document.getElementById("cerr");
+f.addEventListener("submit",function(e){e.preventDefault();var d=new FormData(f);if(d.get("website"))return;
+var name=(d.get("name")||"").trim(),email=(d.get("email")||"").trim(),msg=(d.get("message")||"").trim();
+if(!name||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)||!msg){err.textContent="Please add your name, a valid email and a message.";return;}
+if(!d.get("consent")){err.textContent="Please tick the box so we can store your message and answer you.";return;}
+err.textContent="";var topic=f.topic.options[f.topic.selectedIndex].text,org=(d.get("org")||"").trim();
+var g=new URLSearchParams();g.append("entry.1357137067","Synrevia · "+topic);g.append("entry.1923848433",name);g.append("entry.804314507",email);
+g.append("entry.448674694","other");g.append("entry.636688939",(org?"Organisation: "+org+"\n\n":"")+msg);
+var b=f.querySelector("button");b.disabled=true;b.textContent="Sending…";
+fetch("https://docs.google.com/forms/d/e/1FAIpQLSfRq92lMAtGo1S490pVfkAbg8f-mgugJtPIsziv2dJIBAQ7Rg/formResponse",{method:"POST",mode:"no-cors",body:g})
+.then(function(){f.innerHTML='<p style="margin:0;font:700 22px Space Grotesk,sans-serif">Thank you, '+name.replace(/[<>&]/g,"")+'. We\'ll reply within two working days.</p>';})
+.catch(function(){b.disabled=false;b.textContent="Send message";err.textContent="Your message could not be sent. Please try again in a moment.";});});})();
+</script>
 </body>
 </html>
